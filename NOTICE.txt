@@ -1,27 +1,49 @@
-PoP Mod Manager — third-party software notices
-================================================
+PoP Mod Manager - third-party software notices
+==============================================
 
-This application uses the Qt 6 framework (https://www.qt.io/) under the terms of
-the GNU Lesser General Public License, version 3 (LGPL-3.0).
+PoP Mod Manager's own code is its author's property and is not covered by the
+licences below. Nothing in its terms restricts modifying the LGPL libraries for
+your own use, or reverse engineering to debug such modifications.
 
-  * Qt is © The Qt Company Ltd and other contributors.
-  * The Qt libraries are distributed as separate, dynamically-linked DLLs that
-    you may replace with your own build of the same Qt version.
-  * Corresponding Qt source code (for the exact version shipped) is available at
-    https://download.qt.io/  (and from The Qt Company on request).
-  * No modifications were made to the Qt libraries.
+Qt 6.11.1
+---------
+This application uses the Qt framework (https://www.qt.io/), (C) The Qt Company
+Ltd. and other contributors, under the GNU Lesser General Public License,
+version 3 (LGPL-3.0.txt, which supplements GPL-3.0.txt).
 
-The PoP Mod Manager's own code is NOT covered by the above and remains the author's property.
+  * The Qt libraries (Qt6*.dll, and the plugins under platforms, imageformats,
+    iconengines, tls, networkinformation and qml) are separate, dynamically
+    linked files. You may replace them with your own build of the same Qt
+    version: put the rebuilt files in place of these.
+  * They are unmodified. Their source code is at
+    https://download.qt.io/archive/qt/6.11/6.11.1/single/qt-everywhere-src-6.11.1.tar.xz
+  * Third-party code inside the Qt libraries: QT-THIRD-PARTY.txt.
+  * The small Qt entry point library is linked into PoPModManager.exe under the
+    BSD 3-Clause licence: QT-ENTRYPOINT-LICENSE.txt.
 
-Copyright kaminoer/Simulatte 2026
-All rights reserved.
+GCC 13.1.0 runtime and MinGW-w64
+--------------------------------
+  * libgcc_s_seh-1.dll and libstdc++-6.dll, (C) Free Software Foundation, Inc.:
+    GNU GPL version 3 (GPL-3.0.txt) with the GCC Runtime Library Exception
+    (GCC-RUNTIME-EXCEPTION.txt). Unmodified; source code:
+    https://ftp.gnu.org/gnu/gcc/gcc-13.1.0/gcc-13.1.0.tar.xz
+    Parts are also linked into the launcher, PoPModManager.exe in the top folder.
+  * libwinpthread-1.dll (also linked into the launcher): WINPTHREADS-LICENSE.txt.
+  * MinGW-w64 runtime, linked into the programs: MINGW-W64-RUNTIME-LICENSE.txt.
 
-This software is not licensed for distribution, modification, or commercial use without explicit written permission from the author.
+Linked into the application
+---------------------------
+  * lzokay, (C) 2018 Jack Andersen, MIT licence, modified: LZOKAY-LICENSE.txt.
+    https://github.com/jackoalan/lzokay
+  * miniz, (C) 2013-2014 RAD Game Tools and Valve Software, (C) 2010-2014 Rich
+    Geldreich and Tenacious Software LLC, MIT licence, unmodified:
+    MINIZ-LICENSE.txt. https://github.com/richgel999/miniz
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE.
+Microsoft
+---------
+  * D3Dcompiler_47.dll is (C) Microsoft Corporation, a redistributable part of
+    the Windows SDK, included as Qt provides it. Windows 10 and later have their
+    own copy.
+
+This product includes code from the FreeType Project (https://freetype.org) and
+the Independent JPEG Group, as part of Qt.
